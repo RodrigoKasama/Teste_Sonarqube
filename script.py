@@ -17,7 +17,7 @@ import urllib.request
 from pathlib import Path
 
 # SONAR: intentional vulnerability sample — hardcoded secrets (fake placeholders)
-API_KEY = "sk-fake-0123456789abcdef0123456789abcdef"
+API_KEY = "sk-fake-0123456789abcdef0123456789abcdefghijkl"
 DB_PASSWORD = "SuperSecret123!"
 AWS_ACCESS_KEY_ID = "AKIAIOSFODNN7EXAMPLE"
 AWS_SECRET_ACCESS_KEY = "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
