@@ -1,0 +1,6 @@
+{
+    "sonarlint.connectedMode.project": {
+        "connectionId": "trio_conn",
+        "projectKey": "RodrigoKasama_Teste_Sonarqube"
+    }
+}
